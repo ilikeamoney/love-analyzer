@@ -1,0 +1,337 @@
+0 verbose cli /opt/homebrew/Cellar/node/23.11.0/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.16.0
+2 info using node@v23.11.0
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/imjeongho/study/gemini/ticket-sim/.npmrc
+5 silly config load:file:/Users/imjeongho/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm install @fastify/websocket @fastify/cors
+8 verbose argv "install" "@fastify/websocket" "@fastify/cors" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/imjeongho/study/gemini/ticket-sim/.npm-cache/_logs/2026-06-03T12_48_55_783Z-
+10 verbose logfile /Users/imjeongho/study/gemini/ticket-sim/.npm-cache/_logs/2026-06-03T12_48_55_783Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @fastify/websocket@*
+15 silly packumentCache full:https://registry.npmjs.org/@fastify%2fwebsocket cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@fastify%2fwebsocket 604ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@fastify%2fwebsocket set size:undefined disposed:false
+18 silly fetch manifest @fastify/cors@*
+19 silly packumentCache full:https://registry.npmjs.org/@fastify%2fcors cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@fastify%2fcors 664ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@fastify%2fcors set size:undefined disposed:false
+22 silly placeDep ROOT @fastify/cors@11.2.0 OK for: ticket-sim@1.0.0 want: *
+23 silly placeDep ROOT @fastify/websocket@11.2.0 OK for: ticket-sim@1.0.0 want: *
+24 silly fetch manifest fastify-plugin@^5.0.0
+25 silly packumentCache full:https://registry.npmjs.org/fastify-plugin cache-miss
+26 silly fetch manifest ws@^8.16.0
+27 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+28 silly fetch manifest duplexify@^4.1.3
+29 silly packumentCache full:https://registry.npmjs.org/duplexify cache-miss
+30 silly fetch manifest fastify-plugin@^5.0.0
+31 silly packumentCache full:https://registry.npmjs.org/fastify-plugin cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/fastify-plugin 39ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/fastify-plugin set size:undefined disposed:false
+34 http fetch GET 200 https://registry.npmjs.org/fastify-plugin 75ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/fastify-plugin set size:undefined disposed:false
+36 http fetch GET 200 https://registry.npmjs.org/ws 77ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/ws set size:undefined disposed:false
+38 http fetch GET 200 https://registry.npmjs.org/duplexify 81ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/duplexify set size:undefined disposed:false
+40 silly placeDep ROOT fastify-plugin@5.1.0 OK for: @fastify/cors@11.2.0 want: ^5.0.0
+41 silly fetch manifest bufferutil@^4.0.1
+42 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+43 http fetch GET 200 https://registry.npmjs.org/bufferutil 31ms (cache miss)
+44 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:undefined disposed:false
+45 silly fetch manifest utf-8-validate@>=5.0.2
+46 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+47 http fetch GET 200 https://registry.npmjs.org/utf-8-validate 28ms (cache miss)
+48 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:undefined disposed:false
+49 silly placeDep ROOT duplexify@4.1.3 OK for: @fastify/websocket@11.2.0 want: ^4.1.3
+50 silly placeDep ROOT ws@8.21.0 OK for: @fastify/websocket@11.2.0 want: ^8.16.0
+51 silly fetch manifest inherits@^2.0.3
+52 silly packumentCache full:https://registry.npmjs.org/inherits cache-miss
+53 silly fetch manifest readable-stream@^3.1.1
+54 silly packumentCache full:https://registry.npmjs.org/readable-stream cache-miss
+55 silly fetch manifest stream-shift@^1.0.2
+56 silly packumentCache full:https://registry.npmjs.org/stream-shift cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/inherits 25ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/inherits set size:undefined disposed:false
+59 http fetch GET 200 https://registry.npmjs.org/stream-shift 31ms (cache miss)
+60 silly packumentCache full:https://registry.npmjs.org/stream-shift set size:undefined disposed:false
+61 http fetch GET 200 https://registry.npmjs.org/readable-stream 42ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/readable-stream set size:undefined disposed:false
+63 silly placeDep ROOT inherits@2.0.4 OK for: duplexify@4.1.3 want: ^2.0.3
+64 silly placeDep ROOT readable-stream@3.6.2 OK for: duplexify@4.1.3 want: ^3.1.1
+65 silly placeDep ROOT stream-shift@1.0.3 OK for: duplexify@4.1.3 want: ^1.0.2
+66 silly fetch manifest string_decoder@^1.1.1
+67 silly packumentCache full:https://registry.npmjs.org/string_decoder cache-miss
+68 silly fetch manifest util-deprecate@^1.0.1
+69 silly packumentCache full:https://registry.npmjs.org/util-deprecate cache-miss
+70 http fetch GET 200 https://registry.npmjs.org/util-deprecate 26ms (cache miss)
+71 silly packumentCache full:https://registry.npmjs.org/util-deprecate set size:undefined disposed:false
+72 http fetch GET 200 https://registry.npmjs.org/string_decoder 26ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/string_decoder set size:undefined disposed:false
+74 silly placeDep ROOT string_decoder@1.3.0 OK for: readable-stream@3.6.2 want: ^1.1.1
+75 silly placeDep ROOT util-deprecate@1.0.2 OK for: readable-stream@3.6.2 want: ^1.0.1
+76 silly fetch manifest safe-buffer@~5.2.0
+77 silly packumentCache full:https://registry.npmjs.org/safe-buffer cache-miss
+78 http fetch GET 200 https://registry.npmjs.org/safe-buffer 24ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/safe-buffer set size:undefined disposed:false
+80 silly placeDep ROOT safe-buffer@5.2.1 OK for: string_decoder@1.3.0 want: ~5.2.0
+81 silly reify moves {}
+82 silly audit bulk request {
+82 silly audit   '@assemblyscript/loader': [ '0.19.23' ],
+82 silly audit   '@colors/colors': [ '1.5.0' ],
+82 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+82 silly audit   '@fastify/ajv-compiler': [ '4.0.5' ],
+82 silly audit   '@fastify/error': [ '4.2.0' ],
+82 silly audit   '@fastify/fast-json-stringify-compiler': [ '5.0.3' ],
+82 silly audit   '@fastify/forwarded': [ '3.0.1' ],
+82 silly audit   '@fastify/merge-json-schemas': [ '0.2.1' ],
+82 silly audit   '@fastify/proxy-addr': [ '5.1.0' ],
+82 silly audit   '@ioredis/commands': [ '1.10.0', '1.5.1' ],
+82 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+82 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+82 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+82 silly audit   '@minimistjs/subarg': [ '1.0.0' ],
+82 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-arm64': [ '3.0.4' ],
+82 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-x64': [ '3.0.4' ],
+82 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm': [ '3.0.4' ],
+82 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm64': [ '3.0.4' ],
+82 silly audit   '@msgpackr-extract/msgpackr-extract-linux-x64': [ '3.0.4' ],
+82 silly audit   '@msgpackr-extract/msgpackr-extract-win32-x64': [ '3.0.4' ],
+82 silly audit   '@pinojs/redact': [ '0.4.0' ],
+82 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+82 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+82 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+82 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+82 silly audit   '@types/node': [ '25.9.1' ],
+82 silly audit   'abstract-logging': [ '2.0.1' ],
+82 silly audit   acorn: [ '8.16.0' ],
+82 silly audit   'acorn-walk': [ '8.3.5' ],
+82 silly audit   ajv: [ '8.20.0' ],
+82 silly audit   'ajv-formats': [ '3.0.1' ],
+82 silly audit   'ansi-regex': [ '5.0.1' ],
+82 silly audit   'ansi-styles': [ '4.3.0' ],
+82 silly audit   arg: [ '4.1.3' ],
+82 silly audit   asynckit: [ '0.4.0' ],
+82 silly audit   'atomic-sleep': [ '1.0.0' ],
+82 silly audit   autocannon: [ '8.0.0' ],
+82 silly audit   avvio: [ '9.2.0' ],
+82 silly audit   'base64-js': [ '1.5.1' ],
+82 silly audit   buffer: [ '5.7.1' ],
+82 silly audit   bullmq: [ '5.78.0' ],
+82 silly audit   ioredis: [ '5.10.1', '5.11.0' ],
+82 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+82 silly audit   chalk: [ '4.1.2' ],
+82 silly audit   'char-spinner': [ '1.0.1' ],
+82 silly audit   'cli-table3': [ '0.6.5' ],
+82 silly audit   'cluster-key-slot': [ '1.1.1' ],
+82 silly audit   'color-convert': [ '2.0.1' ],
+82 silly audit   'color-name': [ '1.1.4' ],
+82 silly audit   'color-support': [ '1.1.3' ],
+82 silly audit   colorette: [ '2.0.20' ],
+82 silly audit   'combined-stream': [ '1.0.8' ],
+82 silly audit   cookie: [ '1.1.1' ],
+82 silly audit   'create-require': [ '1.1.1' ],
+82 silly audit   'cron-parser': [ '4.9.0' ],
+82 silly audit   'cross-argv': [ '2.0.0' ],
+82 silly audit   dateformat: [ '4.6.3' ],
+82 silly audit   debug: [ '4.4.3' ],
+82 silly audit   'delayed-stream': [ '1.0.0' ],
+82 silly audit   denque: [ '2.1.0' ],
+82 silly audit   dequal: [ '2.0.3' ],
+82 silly audit   'detect-libc': [ '2.1.2' ],
+82 silly audit   diff: [ '4.0.4' ],
+82 silly audit   'dunder-proto': [ '1.0.1' ],
+82 silly audit   'emoji-regex': [ '8.0.0' ],
+82 silly audit   'end-of-stream': [ '1.4.5' ],
+82 silly audit   'es-define-property': [ '1.0.1' ],
+82 silly audit   'es-errors': [ '1.3.0' ],
+82 silly audit   'es-object-atoms': [ '1.1.2' ],
+82 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+82 silly audit   'fast-copy': [ '4.0.3' ],
+82 silly audit   'fast-decode-uri-component': [ '1.0.1' ],
+82 silly audit   'fast-deep-equal': [ '3.1.3' ],
+82 silly audit   'fast-json-stringify': [ '6.4.0' ],
+82 silly audit   'fast-querystring': [ '1.1.2' ],
+82 silly audit   'fast-safe-stringify': [ '2.1.1' ],
+82 silly audit   'fast-uri': [ '3.1.2' ],
+82 silly audit   fastify: [ '5.8.5' ],
+82 silly audit   fastq: [ '1.20.1' ],
+82 silly audit   'find-my-way': [ '9.6.0' ],
+82 silly audit   'form-data': [ '4.0.5' ],
+82 silly audit   'function-bind': [ '1.1.2' ],
+82 silly audit   'get-intrinsic': [ '1.3.0' ],
+82 silly audit   'get-proto': [ '1.0.1' ],
+82 silly audit   gopd: [ '1.2.0' ],
+82 silly audit   'has-async-hooks': [ '1.0.0' ],
+82 silly audit   'has-flag': [ '4.0.0' ],
+82 silly audit   'has-symbols': [ '1.1.0' ],
+82 silly audit   'has-tostringtag': [ '1.0.2' ],
+82 silly audit   hasown: [ '2.0.4' ],
+82 silly audit   'hdr-histogram-js': [ '3.0.1' ],
+82 silly audit   'hdr-histogram-percentiles-obj': [ '3.0.0' ],
+82 silly audit   'help-me': [ '5.0.0' ],
+82 silly audit   'http-parser-js': [ '0.5.10' ],
+82 silly audit   hyperid: [ '3.3.0' ],
+82 silly audit   ieee754: [ '1.2.1' ],
+82 silly audit   'ipaddr.js': [ '2.4.0' ],
+82 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+82 silly audit   joycon: [ '3.1.1' ],
+82 silly audit   'json-schema-ref-resolver': [ '3.0.0' ],
+82 silly audit   'json-schema-traverse': [ '1.0.0' ],
+82 silly audit   'light-my-request': [ '6.6.0' ],
+82 silly audit   'process-warning': [ '4.0.1', '5.0.0' ],
+82 silly audit   'lodash.chunk': [ '4.2.0' ],
+82 silly audit   'lodash.clonedeep': [ '4.5.0' ],
+82 silly audit   'lodash.defaults': [ '4.2.0' ],
+82 silly audit   'lodash.flatten': [ '4.4.0' ],
+82 silly audit   'lodash.isarguments': [ '3.1.0' ],
+82 silly audit   luxon: [ '3.7.2' ],
+82 silly audit   'make-error': [ '1.3.6' ],
+82 silly audit   'manage-path': [ '2.0.0' ],
+82 silly audit   'math-intrinsics': [ '1.1.0' ],
+82 silly audit   'mime-db': [ '1.52.0' ],
+82 silly audit   'mime-types': [ '2.1.35' ],
+82 silly audit   minimist: [ '1.2.8' ],
+82 silly audit   ms: [ '2.1.3' ],
+82 silly audit   msgpackr: [ '2.0.2' ],
+82 silly audit   'msgpackr-extract': [ '3.0.4' ],
+82 silly audit   'node-abort-controller': [ '3.1.1' ],
+82 silly audit   'node-gyp-build-optional-packages': [ '5.2.2' ],
+82 silly audit   'on-exit-leak-free': [ '2.1.2' ],
+82 silly audit   'on-net-listen': [ '1.1.2' ],
+82 silly audit   once: [ '1.4.0' ],
+82 silly audit   pako: [ '1.0.11' ],
+82 silly audit   pino: [ '10.3.1' ],
+82 silly audit   'pino-abstract-transport': [ '3.0.0' ],
+82 silly audit   'pino-pretty': [ '13.1.3' ],
+82 silly audit   'pino-std-serializers': [ '7.1.0' ],
+82 silly audit   'pretty-bytes': [ '5.6.0' ],
+82 silly audit   progress: [ '2.0.3' ],
+82 silly audit   pump: [ '3.0.4' ],
+82 silly audit   'quick-format-unescaped': [ '4.0.4' ],
+82 silly audit   'real-require': [ '0.2.0', '1.0.0' ],
+82 silly audit   'redis-errors': [ '1.2.0' ],
+82 silly audit   'redis-parser': [ '3.0.0' ],
+82 silly audit   reinterval: [ '1.1.0' ],
+82 silly audit   'require-from-string': [ '2.0.2' ],
+82 silly audit   ret: [ '0.5.0' ],
+82 silly audit   retimer: [ '3.0.0' ],
+82 silly audit   reusify: [ '1.1.0' ],
+82 silly audit   rfdc: [ '1.4.1' ],
+82 silly audit   'safe-regex2': [ '5.1.1' ],
+82 silly audit   'safe-stable-stringify': [ '2.5.0' ],
+82 silly audit   'secure-json-parse': [ '4.1.0' ],
+82 silly audit   semver: [ '7.8.0' ],
+82 silly audit   'set-cookie-parser': [ '2.7.2' ],
+82 silly audit   'sonic-boom': [ '4.2.1' ],
+82 silly audit   split2: [ '4.2.0' ],
+82 silly audit   'standard-as-callback': [ '2.1.0' ],
+82 silly audit   'string-width': [ '4.2.3' ],
+82 silly audit   'strip-ansi': [ '6.0.1' ],
+82 silly audit   'strip-json-comments': [ '5.0.3' ],
+82 silly audit   'supports-color': [ '7.2.0' ],
+82 silly audit   'thread-stream': [ '4.2.0' ],
+82 silly audit   timestring: [ '6.0.0' ],
+82 silly audit   'toad-cache': [ '3.7.1' ],
+82 silly audit   'ts-node': [ '10.9.2' ],
+82 silly audit   tslib: [ '2.8.1' ],
+82 silly audit   typescript: [ '6.0.3' ],
+82 silly audit   'undici-types': [ '7.24.6' ],
+82 silly audit   uuid: [ '8.3.2' ],
+82 silly audit   'uuid-parse': [ '1.1.0' ],
+82 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+82 silly audit   wrappy: [ '1.0.2' ],
+82 silly audit   yn: [ '3.1.1' ],
+82 silly audit   '@fastify/cors': [ '11.2.0' ],
+82 silly audit   '@fastify/websocket': [ '11.2.0' ],
+82 silly audit   'fastify-plugin': [ '5.1.0' ],
+82 silly audit   duplexify: [ '4.1.3' ],
+82 silly audit   ws: [ '8.21.0' ],
+82 silly audit   inherits: [ '2.0.4' ],
+82 silly audit   'readable-stream': [ '3.6.2' ],
+82 silly audit   'stream-shift': [ '1.0.3' ],
+82 silly audit   string_decoder: [ '1.3.0' ],
+82 silly audit   'util-deprecate': [ '1.0.2' ],
+82 silly audit   'safe-buffer': [ '5.2.1' ]
+82 silly audit }
+83 http cache safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 0ms (cache hit)
+84 http cache string_decoder@https://registry.npmjs.org/string_decoder/-/string_decoder-1.3.0.tgz 0ms (cache hit)
+85 http cache readable-stream@https://registry.npmjs.org/readable-stream/-/readable-stream-3.6.2.tgz 0ms (cache hit)
+86 http cache inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 0ms (cache hit)
+87 http cache ws@https://registry.npmjs.org/ws/-/ws-8.21.0.tgz 0ms (cache hit)
+88 http cache duplexify@https://registry.npmjs.org/duplexify/-/duplexify-4.1.3.tgz 0ms (cache hit)
+89 http cache fastify-plugin@https://registry.npmjs.org/fastify-plugin/-/fastify-plugin-5.1.0.tgz 0ms (cache hit)
+90 http cache @fastify/websocket@https://registry.npmjs.org/@fastify/websocket/-/websocket-11.2.0.tgz 0ms (cache hit)
+91 http cache stream-shift@https://registry.npmjs.org/stream-shift/-/stream-shift-1.0.3.tgz 0ms (cache hit)
+92 http cache util-deprecate@https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 0ms (cache hit)
+93 silly tarball no local data for safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz. Extracting by manifest.
+94 silly tarball no local data for string_decoder@https://registry.npmjs.org/string_decoder/-/string_decoder-1.3.0.tgz. Extracting by manifest.
+95 http cache @fastify/cors@https://registry.npmjs.org/@fastify/cors/-/cors-11.2.0.tgz 0ms (cache hit)
+96 silly tarball no local data for readable-stream@https://registry.npmjs.org/readable-stream/-/readable-stream-3.6.2.tgz. Extracting by manifest.
+97 silly tarball no local data for inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz. Extracting by manifest.
+98 silly tarball no local data for ws@https://registry.npmjs.org/ws/-/ws-8.21.0.tgz. Extracting by manifest.
+99 silly tarball no local data for duplexify@https://registry.npmjs.org/duplexify/-/duplexify-4.1.3.tgz. Extracting by manifest.
+100 silly tarball no local data for fastify-plugin@https://registry.npmjs.org/fastify-plugin/-/fastify-plugin-5.1.0.tgz. Extracting by manifest.
+101 silly tarball no local data for @fastify/websocket@https://registry.npmjs.org/@fastify/websocket/-/websocket-11.2.0.tgz. Extracting by manifest.
+102 silly tarball no local data for stream-shift@https://registry.npmjs.org/stream-shift/-/stream-shift-1.0.3.tgz. Extracting by manifest.
+103 silly tarball no local data for util-deprecate@https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz. Extracting by manifest.
+104 silly tarball no local data for @fastify/cors@https://registry.npmjs.org/@fastify/cors/-/cors-11.2.0.tgz. Extracting by manifest.
+105 http fetch GET 200 https://registry.npmjs.org/string_decoder/-/string_decoder-1.3.0.tgz 45ms (cache miss)
+106 http fetch GET 200 https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 45ms (cache miss)
+107 http fetch GET 200 https://registry.npmjs.org/readable-stream/-/readable-stream-3.6.2.tgz 48ms (cache miss)
+108 http fetch GET 200 https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 61ms (cache miss)
+109 http fetch GET 200 https://registry.npmjs.org/stream-shift/-/stream-shift-1.0.3.tgz 75ms (cache miss)
+110 http fetch GET 200 https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 75ms (cache miss)
+111 http fetch GET 200 https://registry.npmjs.org/duplexify/-/duplexify-4.1.3.tgz 76ms (cache miss)
+112 http fetch GET 200 https://registry.npmjs.org/ws/-/ws-8.21.0.tgz 80ms (cache miss)
+113 http fetch GET 200 https://registry.npmjs.org/fastify-plugin/-/fastify-plugin-5.1.0.tgz 124ms (cache miss)
+114 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 190ms
+115 silly audit report {
+115 silly audit report   uuid: [
+115 silly audit report     {
+115 silly audit report       id: 1119441,
+115 silly audit report       url: 'https://github.com/advisories/GHSA-w5hq-g745-h8pq',
+115 silly audit report       title: 'uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided',
+115 silly audit report       severity: 'moderate',
+115 silly audit report       vulnerable_versions: '<11.1.1',
+115 silly audit report       cwe: [Array],
+115 silly audit report       cvss: [Object]
+115 silly audit report     }
+115 silly audit report   ]
+115 silly audit report }
+116 silly packumentCache corgi:https://registry.npmjs.org/uuid cache-miss
+117 http fetch GET 200 https://registry.npmjs.org/uuid 27ms (cache revalidated)
+118 silly packumentCache corgi:https://registry.npmjs.org/uuid set size:81812 disposed:false
+119 silly packumentCache corgi:https://registry.npmjs.org/hyperid cache-miss
+120 http fetch GET 200 https://registry.npmjs.org/@fastify/websocket/-/websocket-11.2.0.tgz 244ms (cache miss)
+121 http fetch GET 200 https://registry.npmjs.org/@fastify/cors/-/cors-11.2.0.tgz 250ms (cache miss)
+122 http fetch GET 200 https://registry.npmjs.org/hyperid 190ms (cache revalidated)
+123 silly packumentCache corgi:https://registry.npmjs.org/hyperid set size:35270 disposed:false
+124 silly packumentCache corgi:https://registry.npmjs.org/autocannon cache-miss
+125 http fetch GET 200 https://registry.npmjs.org/autocannon 194ms (cache revalidated)
+126 silly packumentCache corgi:https://registry.npmjs.org/autocannon set size:156999 disposed:false
+127 silly ADD node_modules/safe-buffer
+128 silly ADD node_modules/util-deprecate
+129 silly ADD node_modules/string_decoder
+130 silly ADD node_modules/stream-shift
+131 silly ADD node_modules/readable-stream
+132 silly ADD node_modules/inherits
+133 silly ADD node_modules/ws
+134 silly ADD node_modules/duplexify
+135 silly ADD node_modules/fastify-plugin
+136 silly ADD node_modules/@fastify/websocket
+137 silly ADD node_modules/@fastify/cors
+138 warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+138 warn allow-scripts   msgpackr-extract@3.0.4 (install: node-gyp rebuild)
+138 warn allow-scripts
+138 warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+139 verbose cwd /Users/imjeongho/study/gemini/ticket-sim
+140 verbose os Darwin 25.5.0
+141 verbose node v23.11.0
+142 verbose npm  v11.16.0
+143 verbose exit 0
+144 info ok

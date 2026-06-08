@@ -1,0 +1,193 @@
+.app-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+  width: 100vw;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+/* --- Left Side: User View --- */
+.user-view {
+  background-color: #ffffff;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 2px solid #e2e8f0;
+  overflow-y: auto;
+}
+
+.concert-card {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.concert-image {
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 3rem;
+}
+
+.concert-info {
+  padding: 25px;
+}
+
+.concert-info h2 {
+  margin: 0 0 10px 0;
+  color: #1e293b;
+}
+
+.concert-info p {
+  color: #64748b;
+  margin: 0;
+}
+
+.price-tag {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #f1f5f9;
+  border-radius: 30px;
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+.waiting-room {
+  text-align: center;
+  padding: 40px;
+  background: #f8fafc;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.queue-pos {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #3b82f6;
+  display: block;
+  margin: 20px 0;
+}
+
+.loader-spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #3b82f6;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.result-screen {
+  text-align: center;
+  padding: 50px;
+}
+
+.result-screen.success h1 { color: #10b981; }
+.result-screen.fail h1 { color: #ef4444; }
+
+/* --- Right Side: Admin Dashboard --- */
+.admin-view {
+  background-color: #0f172a;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.admin-card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.admin-card span {
+  display: block;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.admin-card b {
+  font-size: 1.8rem;
+  color: #38bdf8;
+}
+
+.log-box {
+  background: rgba(0,0,0,0.3);
+  border-radius: 12px;
+  padding: 15px;
+  height: 250px;
+  overflow-y: auto;
+  font-family: monospace;
+  font-size: 0.8rem;
+  margin-bottom: 30px;
+}
+
+.winner-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.winner-tag {
+  background: #10b981;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.btn-buy {
+  background: linear-gradient(45deg, #3b82f6, #2563eb);
+  color: white;
+  padding: 18px 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+  transition: transform 0.2s;
+}
+
+.btn-buy:hover {
+  transform: translateY(-2px);
+}
+
+.btn-buy:disabled {
+  background: #cbd5e1;
+  box-shadow: none;
+}

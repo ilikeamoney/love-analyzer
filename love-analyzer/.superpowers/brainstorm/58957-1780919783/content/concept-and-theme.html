@@ -1,0 +1,58 @@
+<h2>분석 컨셉 및 디자인 테마 제안</h2>
+<p class="subtitle">상대방의 호감도를 분석하고 시각화하는 핵심 방식에 대한 제안입니다.</p>
+
+<div class="section">
+  <h3>1. 2D 그래프 축(Axes) 정의</h3>
+  <p>상대방이 나에게 가진 관심과 그 표현 방식을 분석하기 위한 두 가지 축을 제안합니다.</p>
+  <div class="options">
+    <div class="option" data-choice="interest-expression" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>관심도 vs 표현 적극성</h3>
+        <p><b>X축 (관심도):</b> 감정적인 호감의 크기 (내적 호감)</p>
+        <p><b>Y축 (표현도):</b> 행동으로 나타나는 적극성 (외적 표현: 먼저 연락하기, 약속 잡기 등)</p>
+        <div class="placeholder" style="height:150px; display:flex; align-items:center; justify-content:center; border: 1px dashed #ccc; margin-top:10px;">
+          <div style="position:relative; width:100px; height:100px; border-left:2px solid #333; border-bottom:2px solid #333;">
+            <span style="position:absolute; bottom:-20px; right:0; font-size:10px;">관심도 →</span>
+            <span style="position:absolute; top:0; left:-30px; font-size:10px; transform:rotate(-90deg);">표현 적극성 →</span>
+            <div style="position:absolute; bottom:60%; left:70%; width:8px; height:8px; background:pink; border-radius:50%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="option" data-choice="stability-excitement" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>친밀함 vs 설렘(텐션)</h3>
+        <p><b>X축 (친밀함):</b> 대화의 편안함과 신뢰도</p>
+        <p><b>Y축 (긴장감):</b> 이성적인 설렘과 성적 긴장감(Tension)</p>
+        <div class="placeholder" style="height:150px; display:flex; align-items:center; justify-content:center; border: 1px dashed #ccc; margin-top:10px;">
+          <div style="position:relative; width:100px; height:100px; border-left:2px solid #333; border-bottom:2px solid #333;">
+            <span style="position:absolute; bottom:-20px; right:0; font-size:10px;">친밀함 →</span>
+            <span style="position:absolute; top:0; left:-30px; font-size:10px; transform:rotate(-90deg);">긴장감 →</span>
+            <div style="position:absolute; bottom:40%; left:80%; width:8px; height:8px; background:pink; border-radius:50%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>2. UI 디자인 테마</h3>
+  <p>깔끔한 흰색 배경에 연분홍색 포인트 컬러를 사용한 테마입니다.</p>
+  <div class="mockup">
+    <div class="mockup-header" style="background:#fff; color:#333; border-bottom:1px solid #eee;">Love Signal Analyzer</div>
+    <div class="mockup-body" style="background:#fff; padding:20px; border-radius:0 0 8px 8px;">
+      <div style="background:#FFF5F7; padding:15px; border-radius:15px; border:1px solid #FFD1DC; margin-bottom:15px; color:#D63384;">
+        "오늘 뭐해? 영화 보러 갈래?"
+      </div>
+      <div style="background:#f8f9fa; padding:15px; border-radius:15px; margin-bottom:15px; text-align:right;">
+        "좋아! 무슨 영화 볼까?"
+      </div>
+      <button style="background:#FFD1DC; border:none; color:#D63384; padding:10px 20px; border-radius:25px; width:100%; font-weight:bold; cursor:pointer;">
+        분석 시작하기
+      </button>
+    </div>
+  </div>
+</div>

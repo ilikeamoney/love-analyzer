@@ -1,0 +1,328 @@
+0 verbose cli /opt/homebrew/Cellar/node/23.11.0/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.16.0
+2 info using node@v23.11.0
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/imjeongho/study/gemini/ticket-sim/.npmrc
+5 silly config load:file:/Users/imjeongho/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm install typescript ts-node
+8 verbose argv "install" "typescript" "ts-node" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/imjeongho/study/gemini/ticket-sim/.npm-cache/_logs/2026-06-03T12_42_05_055Z-
+10 verbose logfile /Users/imjeongho/study/gemini/ticket-sim/.npm-cache/_logs/2026-06-03T12_42_05_055Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest typescript@*
+15 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 160ms
+17 http fetch GET 200 https://registry.npmjs.org/typescript 290ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/typescript set size:undefined disposed:false
+19 silly fetch manifest ts-node@*
+20 silly packumentCache full:https://registry.npmjs.org/ts-node cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/ts-node 57ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/ts-node set size:undefined disposed:false
+23 silly fetch manifest @swc/core@>=1.2.50
+24 silly packumentCache full:https://registry.npmjs.org/@swc%2fcore cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@swc%2fcore 122ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/@swc%2fcore set size:undefined disposed:false
+27 silly fetch manifest @swc/helpers@>=0.5.17
+28 silly packumentCache full:https://registry.npmjs.org/@swc%2fhelpers cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@swc%2fhelpers 62ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/@swc%2fhelpers set size:undefined disposed:false
+31 silly fetch manifest @swc/wasm@>=1.2.50
+32 silly packumentCache full:https://registry.npmjs.org/@swc%2fwasm cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/@swc%2fwasm 100ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/@swc%2fwasm set size:undefined disposed:false
+35 silly fetch manifest @types/node@*
+36 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 191ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+39 silly placeDep ROOT ts-node@10.9.2 OK for: ticket-sim@1.0.0 want: *
+40 silly placeDep ROOT typescript@6.0.3 OK for: ts-node@10.9.2 want: >=2.7
+41 silly placeDep ROOT @types/node@25.9.1 OK for: ts-node@10.9.2 want: *
+42 silly placeDep ROOT typescript@6.0.3 REPLACE for: ticket-sim@1.0.0 want: *
+43 silly fetch manifest yn@3.1.1
+44 silly packumentCache full:https://registry.npmjs.org/yn cache-miss
+45 silly fetch manifest arg@^4.1.0
+46 silly packumentCache full:https://registry.npmjs.org/arg cache-miss
+47 silly fetch manifest diff@^4.0.1
+48 silly packumentCache full:https://registry.npmjs.org/diff cache-miss
+49 silly fetch manifest acorn@^8.4.1
+50 silly packumentCache full:https://registry.npmjs.org/acorn cache-miss
+51 silly fetch manifest acorn-walk@^8.1.1
+52 silly packumentCache full:https://registry.npmjs.org/acorn-walk cache-miss
+53 silly fetch manifest make-error@^1.1.1
+54 silly packumentCache full:https://registry.npmjs.org/make-error cache-miss
+55 silly fetch manifest create-require@^1.1.0
+56 silly packumentCache full:https://registry.npmjs.org/create-require cache-miss
+57 silly fetch manifest @tsconfig/node10@^1.0.7
+58 silly packumentCache full:https://registry.npmjs.org/@tsconfig%2fnode10 cache-miss
+59 silly fetch manifest @tsconfig/node12@^1.0.7
+60 silly packumentCache full:https://registry.npmjs.org/@tsconfig%2fnode12 cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/yn 30ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/yn set size:undefined disposed:false
+63 silly fetch manifest @tsconfig/node14@^1.0.0
+64 silly packumentCache full:https://registry.npmjs.org/@tsconfig%2fnode14 cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/arg 34ms (cache miss)
+66 silly packumentCache full:https://registry.npmjs.org/arg set size:undefined disposed:false
+67 silly fetch manifest @tsconfig/node16@^1.0.2
+68 silly packumentCache full:https://registry.npmjs.org/@tsconfig%2fnode16 cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/create-require 63ms (cache miss)
+70 silly packumentCache full:https://registry.npmjs.org/create-require set size:undefined disposed:false
+71 silly fetch manifest v8-compile-cache-lib@^3.0.1
+72 silly packumentCache full:https://registry.npmjs.org/v8-compile-cache-lib cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/diff 65ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/diff set size:undefined disposed:false
+75 silly fetch manifest @cspotcode/source-map-support@^0.8.0
+76 silly packumentCache full:https://registry.npmjs.org/@cspotcode%2fsource-map-support cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/make-error 67ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/make-error set size:undefined disposed:false
+79 silly fetch manifest undici-types@>=7.24.0 <7.24.7
+80 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+81 http fetch GET 200 https://registry.npmjs.org/@tsconfig%2fnode14 41ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/@tsconfig%2fnode14 set size:undefined disposed:false
+83 http fetch GET 200 https://registry.npmjs.org/acorn-walk 78ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/acorn-walk set size:undefined disposed:false
+85 http fetch GET 200 https://registry.npmjs.org/@tsconfig%2fnode16 47ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/@tsconfig%2fnode16 set size:undefined disposed:false
+87 http fetch GET 200 https://registry.npmjs.org/acorn 81ms (cache miss)
+88 silly packumentCache full:https://registry.npmjs.org/acorn set size:undefined disposed:false
+89 http fetch GET 200 https://registry.npmjs.org/@tsconfig%2fnode10 85ms (cache miss)
+90 silly packumentCache full:https://registry.npmjs.org/@tsconfig%2fnode10 set size:undefined disposed:false
+91 http fetch GET 200 https://registry.npmjs.org/v8-compile-cache-lib 24ms (cache miss)
+92 silly packumentCache full:https://registry.npmjs.org/v8-compile-cache-lib set size:undefined disposed:false
+93 http fetch GET 200 https://registry.npmjs.org/@tsconfig%2fnode12 90ms (cache miss)
+94 silly packumentCache full:https://registry.npmjs.org/@tsconfig%2fnode12 set size:undefined disposed:false
+95 http fetch GET 200 https://registry.npmjs.org/undici-types 32ms (cache miss)
+96 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+97 http fetch GET 200 https://registry.npmjs.org/@cspotcode%2fsource-map-support 50ms (cache miss)
+98 silly packumentCache full:https://registry.npmjs.org/@cspotcode%2fsource-map-support set size:undefined disposed:false
+99 silly placeDep ROOT undici-types@7.24.6 OK for: @types/node@25.9.1 want: >=7.24.0 <7.24.7
+100 silly placeDep ROOT @cspotcode/source-map-support@0.8.1 OK for: ts-node@10.9.2 want: ^0.8.0
+101 silly placeDep ROOT @tsconfig/node10@1.0.12 OK for: ts-node@10.9.2 want: ^1.0.7
+102 silly placeDep ROOT @tsconfig/node12@1.0.11 OK for: ts-node@10.9.2 want: ^1.0.7
+103 silly placeDep ROOT @tsconfig/node14@1.0.3 OK for: ts-node@10.9.2 want: ^1.0.0
+104 silly placeDep ROOT @tsconfig/node16@1.0.4 OK for: ts-node@10.9.2 want: ^1.0.2
+105 silly placeDep ROOT acorn@8.16.0 OK for: ts-node@10.9.2 want: ^8.4.1
+106 silly placeDep ROOT acorn-walk@8.3.5 OK for: ts-node@10.9.2 want: ^8.1.1
+107 silly placeDep ROOT arg@4.1.3 OK for: ts-node@10.9.2 want: ^4.1.0
+108 silly placeDep ROOT create-require@1.1.1 OK for: ts-node@10.9.2 want: ^1.1.0
+109 silly placeDep ROOT diff@4.0.4 OK for: ts-node@10.9.2 want: ^4.0.1
+110 silly placeDep ROOT make-error@1.3.6 OK for: ts-node@10.9.2 want: ^1.1.1
+111 silly placeDep ROOT v8-compile-cache-lib@3.0.1 OK for: ts-node@10.9.2 want: ^3.0.1
+112 silly placeDep ROOT yn@3.1.1 OK for: ts-node@10.9.2 want: 3.1.1
+113 silly fetch manifest @jridgewell/trace-mapping@0.3.9
+114 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2ftrace-mapping cache-miss
+115 http fetch GET 200 https://registry.npmjs.org/@jridgewell%2ftrace-mapping 41ms (cache miss)
+116 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2ftrace-mapping set size:undefined disposed:false
+117 silly placeDep ROOT @jridgewell/trace-mapping@0.3.9 OK for: @cspotcode/source-map-support@0.8.1 want: 0.3.9
+118 silly fetch manifest @jridgewell/resolve-uri@^3.0.3
+119 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fresolve-uri cache-miss
+120 silly fetch manifest @jridgewell/sourcemap-codec@^1.4.10
+121 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fsourcemap-codec cache-miss
+122 http fetch GET 200 https://registry.npmjs.org/@jridgewell%2fsourcemap-codec 39ms (cache miss)
+123 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fsourcemap-codec set size:undefined disposed:false
+124 http fetch GET 200 https://registry.npmjs.org/@jridgewell%2fresolve-uri 53ms (cache miss)
+125 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fresolve-uri set size:undefined disposed:false
+126 silly placeDep ROOT @jridgewell/resolve-uri@3.1.2 OK for: @jridgewell/trace-mapping@0.3.9 want: ^3.0.3
+127 silly placeDep ROOT @jridgewell/sourcemap-codec@1.5.5 OK for: @jridgewell/trace-mapping@0.3.9 want: ^1.4.10
+128 silly reify moves {}
+129 silly audit bulk request {
+129 silly audit   '@fastify/ajv-compiler': [ '4.0.5' ],
+129 silly audit   '@fastify/error': [ '4.2.0' ],
+129 silly audit   '@fastify/fast-json-stringify-compiler': [ '5.0.3' ],
+129 silly audit   '@fastify/forwarded': [ '3.0.1' ],
+129 silly audit   '@fastify/merge-json-schemas': [ '0.2.1' ],
+129 silly audit   '@fastify/proxy-addr': [ '5.1.0' ],
+129 silly audit   '@ioredis/commands': [ '1.10.0', '1.5.1' ],
+129 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-arm64': [ '3.0.4' ],
+129 silly audit   '@msgpackr-extract/msgpackr-extract-darwin-x64': [ '3.0.4' ],
+129 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm': [ '3.0.4' ],
+129 silly audit   '@msgpackr-extract/msgpackr-extract-linux-arm64': [ '3.0.4' ],
+129 silly audit   '@msgpackr-extract/msgpackr-extract-linux-x64': [ '3.0.4' ],
+129 silly audit   '@msgpackr-extract/msgpackr-extract-win32-x64': [ '3.0.4' ],
+129 silly audit   '@pinojs/redact': [ '0.4.0' ],
+129 silly audit   'abstract-logging': [ '2.0.1' ],
+129 silly audit   ajv: [ '8.20.0' ],
+129 silly audit   'ajv-formats': [ '3.0.1' ],
+129 silly audit   'atomic-sleep': [ '1.0.0' ],
+129 silly audit   avvio: [ '9.2.0' ],
+129 silly audit   bullmq: [ '5.78.0' ],
+129 silly audit   ioredis: [ '5.10.1', '5.11.0' ],
+129 silly audit   'cluster-key-slot': [ '1.1.1' ],
+129 silly audit   colorette: [ '2.0.20' ],
+129 silly audit   cookie: [ '1.1.1' ],
+129 silly audit   'cron-parser': [ '4.9.0' ],
+129 silly audit   dateformat: [ '4.6.3' ],
+129 silly audit   debug: [ '4.4.3' ],
+129 silly audit   denque: [ '2.1.0' ],
+129 silly audit   dequal: [ '2.0.3' ],
+129 silly audit   'detect-libc': [ '2.1.2' ],
+129 silly audit   'end-of-stream': [ '1.4.5' ],
+129 silly audit   'fast-copy': [ '4.0.3' ],
+129 silly audit   'fast-decode-uri-component': [ '1.0.1' ],
+129 silly audit   'fast-deep-equal': [ '3.1.3' ],
+129 silly audit   'fast-json-stringify': [ '6.4.0' ],
+129 silly audit   'fast-querystring': [ '1.1.2' ],
+129 silly audit   'fast-safe-stringify': [ '2.1.1' ],
+129 silly audit   'fast-uri': [ '3.1.2' ],
+129 silly audit   fastify: [ '5.8.5' ],
+129 silly audit   fastq: [ '1.20.1' ],
+129 silly audit   'find-my-way': [ '9.6.0' ],
+129 silly audit   'help-me': [ '5.0.0' ],
+129 silly audit   'ipaddr.js': [ '2.4.0' ],
+129 silly audit   joycon: [ '3.1.1' ],
+129 silly audit   'json-schema-ref-resolver': [ '3.0.0' ],
+129 silly audit   'json-schema-traverse': [ '1.0.0' ],
+129 silly audit   'light-my-request': [ '6.6.0' ],
+129 silly audit   'process-warning': [ '4.0.1', '5.0.0' ],
+129 silly audit   'lodash.defaults': [ '4.2.0' ],
+129 silly audit   'lodash.isarguments': [ '3.1.0' ],
+129 silly audit   luxon: [ '3.7.2' ],
+129 silly audit   minimist: [ '1.2.8' ],
+129 silly audit   ms: [ '2.1.3' ],
+129 silly audit   msgpackr: [ '2.0.2' ],
+129 silly audit   'msgpackr-extract': [ '3.0.4' ],
+129 silly audit   'node-abort-controller': [ '3.1.1' ],
+129 silly audit   'node-gyp-build-optional-packages': [ '5.2.2' ],
+129 silly audit   'on-exit-leak-free': [ '2.1.2' ],
+129 silly audit   once: [ '1.4.0' ],
+129 silly audit   pino: [ '10.3.1' ],
+129 silly audit   'pino-abstract-transport': [ '3.0.0' ],
+129 silly audit   'pino-pretty': [ '13.1.3' ],
+129 silly audit   'pino-std-serializers': [ '7.1.0' ],
+129 silly audit   pump: [ '3.0.4' ],
+129 silly audit   'quick-format-unescaped': [ '4.0.4' ],
+129 silly audit   'real-require': [ '0.2.0', '1.0.0' ],
+129 silly audit   'redis-errors': [ '1.2.0' ],
+129 silly audit   'redis-parser': [ '3.0.0' ],
+129 silly audit   'require-from-string': [ '2.0.2' ],
+129 silly audit   ret: [ '0.5.0' ],
+129 silly audit   reusify: [ '1.1.0' ],
+129 silly audit   rfdc: [ '1.4.1' ],
+129 silly audit   'safe-regex2': [ '5.1.1' ],
+129 silly audit   'safe-stable-stringify': [ '2.5.0' ],
+129 silly audit   'secure-json-parse': [ '4.1.0' ],
+129 silly audit   semver: [ '7.8.0' ],
+129 silly audit   'set-cookie-parser': [ '2.7.2' ],
+129 silly audit   'sonic-boom': [ '4.2.1' ],
+129 silly audit   split2: [ '4.2.0' ],
+129 silly audit   'standard-as-callback': [ '2.1.0' ],
+129 silly audit   'strip-json-comments': [ '5.0.3' ],
+129 silly audit   'thread-stream': [ '4.2.0' ],
+129 silly audit   'toad-cache': [ '3.7.1' ],
+129 silly audit   tslib: [ '2.8.1' ],
+129 silly audit   wrappy: [ '1.0.2' ],
+129 silly audit   'ts-node': [ '10.9.2' ],
+129 silly audit   '@types/node': [ '25.9.1' ],
+129 silly audit   typescript: [ '6.0.3' ],
+129 silly audit   'undici-types': [ '7.24.6' ],
+129 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+129 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+129 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+129 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+129 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+129 silly audit   acorn: [ '8.16.0' ],
+129 silly audit   'acorn-walk': [ '8.3.5' ],
+129 silly audit   arg: [ '4.1.3' ],
+129 silly audit   'create-require': [ '1.1.1' ],
+129 silly audit   diff: [ '4.0.4' ],
+129 silly audit   'make-error': [ '1.3.6' ],
+129 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+129 silly audit   yn: [ '3.1.1' ],
+129 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+129 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+129 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ]
+129 silly audit }
+130 http cache @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 1ms (cache hit)
+131 http cache @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 0ms (cache hit)
+132 http cache @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.9.tgz 0ms (cache hit)
+133 http cache yn@https://registry.npmjs.org/yn/-/yn-3.1.1.tgz 0ms (cache hit)
+134 http cache make-error@https://registry.npmjs.org/make-error/-/make-error-1.3.6.tgz 0ms (cache hit)
+135 http cache diff@https://registry.npmjs.org/diff/-/diff-4.0.4.tgz 0ms (cache hit)
+136 http cache create-require@https://registry.npmjs.org/create-require/-/create-require-1.1.1.tgz 0ms (cache hit)
+137 http cache arg@https://registry.npmjs.org/arg/-/arg-4.1.3.tgz 0ms (cache hit)
+138 http cache acorn-walk@https://registry.npmjs.org/acorn-walk/-/acorn-walk-8.3.5.tgz 0ms (cache hit)
+139 http cache acorn@https://registry.npmjs.org/acorn/-/acorn-8.16.0.tgz 0ms (cache hit)
+140 http cache @tsconfig/node12@https://registry.npmjs.org/@tsconfig/node12/-/node12-1.0.11.tgz 0ms (cache hit)
+141 http cache @tsconfig/node14@https://registry.npmjs.org/@tsconfig/node14/-/node14-1.0.3.tgz 0ms (cache hit)
+142 http cache @tsconfig/node16@https://registry.npmjs.org/@tsconfig/node16/-/node16-1.0.4.tgz 0ms (cache hit)
+143 http cache v8-compile-cache-lib@https://registry.npmjs.org/v8-compile-cache-lib/-/v8-compile-cache-lib-3.0.1.tgz 0ms (cache hit)
+144 http cache @cspotcode/source-map-support@https://registry.npmjs.org/@cspotcode/source-map-support/-/source-map-support-0.8.1.tgz 0ms (cache hit)
+145 http cache typescript@https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz 0ms (cache hit)
+146 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz 0ms (cache hit)
+147 silly tarball no local data for @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz. Extracting by manifest.
+148 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-25.9.1.tgz 0ms (cache hit)
+149 silly tarball no local data for @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz. Extracting by manifest.
+150 http cache ts-node@https://registry.npmjs.org/ts-node/-/ts-node-10.9.2.tgz 0ms (cache hit)
+151 silly tarball no local data for @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.9.tgz. Extracting by manifest.
+152 silly tarball no local data for yn@https://registry.npmjs.org/yn/-/yn-3.1.1.tgz. Extracting by manifest.
+153 silly tarball no local data for make-error@https://registry.npmjs.org/make-error/-/make-error-1.3.6.tgz. Extracting by manifest.
+154 http cache @tsconfig/node10@https://registry.npmjs.org/@tsconfig/node10/-/node10-1.0.12.tgz 0ms (cache hit)
+155 silly tarball no local data for diff@https://registry.npmjs.org/diff/-/diff-4.0.4.tgz. Extracting by manifest.
+156 silly tarball no local data for create-require@https://registry.npmjs.org/create-require/-/create-require-1.1.1.tgz. Extracting by manifest.
+157 silly tarball no local data for arg@https://registry.npmjs.org/arg/-/arg-4.1.3.tgz. Extracting by manifest.
+158 silly tarball no local data for acorn-walk@https://registry.npmjs.org/acorn-walk/-/acorn-walk-8.3.5.tgz. Extracting by manifest.
+159 silly tarball no local data for acorn@https://registry.npmjs.org/acorn/-/acorn-8.16.0.tgz. Extracting by manifest.
+160 silly tarball no local data for @tsconfig/node12@https://registry.npmjs.org/@tsconfig/node12/-/node12-1.0.11.tgz. Extracting by manifest.
+161 silly tarball no local data for @tsconfig/node14@https://registry.npmjs.org/@tsconfig/node14/-/node14-1.0.3.tgz. Extracting by manifest.
+162 silly tarball no local data for @tsconfig/node16@https://registry.npmjs.org/@tsconfig/node16/-/node16-1.0.4.tgz. Extracting by manifest.
+163 silly tarball no local data for v8-compile-cache-lib@https://registry.npmjs.org/v8-compile-cache-lib/-/v8-compile-cache-lib-3.0.1.tgz. Extracting by manifest.
+164 silly tarball no local data for @cspotcode/source-map-support@https://registry.npmjs.org/@cspotcode/source-map-support/-/source-map-support-0.8.1.tgz. Extracting by manifest.
+165 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz. Extracting by manifest.
+166 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz. Extracting by manifest.
+167 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-25.9.1.tgz. Extracting by manifest.
+168 silly tarball no local data for ts-node@https://registry.npmjs.org/ts-node/-/ts-node-10.9.2.tgz. Extracting by manifest.
+169 silly tarball no local data for @tsconfig/node10@https://registry.npmjs.org/@tsconfig/node10/-/node10-1.0.12.tgz. Extracting by manifest.
+170 http fetch GET 200 https://registry.npmjs.org/create-require/-/create-require-1.1.1.tgz 45ms (cache miss)
+171 http fetch GET 200 https://registry.npmjs.org/yn/-/yn-3.1.1.tgz 46ms (cache miss)
+172 http fetch GET 200 https://registry.npmjs.org/make-error/-/make-error-1.3.6.tgz 46ms (cache miss)
+173 http fetch GET 200 https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 50ms (cache miss)
+174 http fetch GET 200 https://registry.npmjs.org/arg/-/arg-4.1.3.tgz 49ms (cache miss)
+175 http fetch GET 200 https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 53ms (cache miss)
+176 http fetch GET 200 https://registry.npmjs.org/diff/-/diff-4.0.4.tgz 54ms (cache miss)
+177 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz 68ms (cache miss)
+178 http fetch GET 200 https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.9.tgz 85ms (cache miss)
+179 http fetch GET 200 https://registry.npmjs.org/@cspotcode/source-map-support/-/source-map-support-0.8.1.tgz 92ms (cache miss)
+180 http fetch GET 200 https://registry.npmjs.org/acorn-walk/-/acorn-walk-8.3.5.tgz 101ms (cache miss)
+181 http fetch GET 200 https://registry.npmjs.org/v8-compile-cache-lib/-/v8-compile-cache-lib-3.0.1.tgz 119ms (cache miss)
+182 http fetch GET 200 https://registry.npmjs.org/@tsconfig/node10/-/node10-1.0.12.tgz 124ms (cache miss)
+183 http fetch GET 200 https://registry.npmjs.org/@tsconfig/node14/-/node14-1.0.3.tgz 148ms (cache miss)
+184 http fetch GET 200 https://registry.npmjs.org/@tsconfig/node12/-/node12-1.0.11.tgz 175ms (cache miss)
+185 http fetch GET 200 https://registry.npmjs.org/@tsconfig/node16/-/node16-1.0.4.tgz 176ms (cache miss)
+186 http fetch GET 200 https://registry.npmjs.org/ts-node/-/ts-node-10.9.2.tgz 183ms (cache miss)
+187 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-25.9.1.tgz 205ms (cache miss)
+188 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 250ms
+189 silly audit report {}
+190 http fetch GET 200 https://registry.npmjs.org/acorn/-/acorn-8.16.0.tgz 251ms (cache miss)
+191 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz 616ms (cache miss)
+192 silly ADD node_modules/@jridgewell/sourcemap-codec
+193 silly ADD node_modules/@jridgewell/resolve-uri
+194 silly ADD node_modules/@jridgewell/trace-mapping
+195 silly ADD node_modules/yn
+196 silly ADD node_modules/v8-compile-cache-lib
+197 silly ADD node_modules/make-error
+198 silly ADD node_modules/diff
+199 silly ADD node_modules/create-require
+200 silly ADD node_modules/arg
+201 silly ADD node_modules/acorn-walk
+202 silly ADD node_modules/acorn
+203 silly ADD node_modules/@tsconfig/node16
+204 silly ADD node_modules/@tsconfig/node14
+205 silly ADD node_modules/@tsconfig/node12
+206 silly ADD node_modules/@tsconfig/node10
+207 silly ADD node_modules/@cspotcode/source-map-support
+208 silly ADD node_modules/undici-types
+209 silly ADD node_modules/typescript
+210 silly ADD node_modules/@types/node
+211 silly ADD node_modules/ts-node
+212 warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+212 warn allow-scripts   msgpackr-extract@3.0.4 (install: node-gyp rebuild)
+212 warn allow-scripts
+212 warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+213 verbose cwd /Users/imjeongho/study/gemini/ticket-sim
+214 verbose os Darwin 25.5.0
+215 verbose node v23.11.0
+216 verbose npm  v11.16.0
+217 verbose exit 0
+218 info ok

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jump Up 3D: Boss Edition</title>
+    <style>
+      body { margin: 0; overflow: hidden; background: #000; }
+      canvas { display: block; }
+      #ui {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        color: white;
+        font-family: sans-serif;
+        pointer-events: none;
+        text-shadow: 1px 1px 2px black;
+      }
+      #menu {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: rgba(0,0,0,0.8);
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-family: sans-serif;
+        z-index: 100;
+      }
+      .menu-btn {
+        margin: 10px;
+        padding: 15px 30px;
+        font-size: 20px;
+        cursor: pointer;
+        background: #444;
+        color: white;
+        border: 2px solid #666;
+        border-radius: 5px;
+      }
+      .menu-btn:hover { background: #666; }
+      #boss-ui {
+        position: absolute;
+        bottom: 50px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 60%;
+        height: 20px;
+        background: #333;
+        border: 2px solid white;
+        display: none;
+      }
+      #boss-hp {
+        width: 100%;
+        height: 100%;
+        background: red;
+      }
+      #player-hp {
+        font-size: 24px;
+        font-weight: bold;
+        color: #ff4444;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="ui">
+      <div>WASD: Move | Space: Double Jump</div>
+      <div>V: Camera | B: Free Look | C: Attack</div>
+      <div id="stage-name" style="font-size: 20px; color: #ffff00;">Stage 1: Meadow</div>
+      <div id="height">Height: 0m</div>
+      <div id="player-hp">HP: ♥♥♥♥♥</div>
+    </div>
+
+    <div id="boss-ui">
+      <div id="boss-hp"></div>
+      <div style="text-align: center; color: white; margin-top: -20px;">BOSS HP</div>
+    </div>
+
+    <div id="menu">
+      <h1>GAME MENU</h1>
+      <p>Select Stage to Warp:</p>
+      <div>
+        <button class="menu-btn" onclick="warpStage(0)">Stage 1</button>
+        <button class="menu-btn" onclick="warpStage(1)">Stage 2</button>
+        <button class="menu-btn" onclick="warpStage(2)">Stage 3</button>
+        <button class="menu-btn" onclick="warpStage(3)">Stage 4</button>
+        <button class="menu-btn" onclick="warpStage(4)">Stage 5</button>
+        <button class="menu-btn" onclick="warpStage(5)">BOSS</button>
+      </div>
+      <button class="menu-btn" style="margin-top: 50px;" onclick="toggleMenu()">RESUME</button>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.style.display = 'none';
+            document.body.requestPointerLock();
+        }
+        function warpStage(index) {
+            window.dispatchEvent(new CustomEvent('warp-stage', { detail: index }));
+            toggleMenu();
+        }
+    </script>
+  </body>
+</html>
